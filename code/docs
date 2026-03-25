@@ -1,0 +1,12 @@
+| Label                   | Internal Name            | Field Type       | Description                                                       | Dropdown Options                                                 |
+| ----------------------- | ------------------------ | ---------------- | ----------------------------------------------------------------- | ---------------------------------------------------------------- |
+| **Call Status**         | `sf_call_status`         | Dropdown Select  | Stores the final status of the call                               | - Answered  <br> - Voicemail <br> - No Answer                    |
+| **Call Outcome**        | `sf_call_outcome`        | Dropdown Select  | Result of the call from the voice agent                           | - Booked <br> - Qualified <br> - Declined <br> - Nurture         |
+| **Transcript URL**      | `sf_transcript_url`      | Single-line text | Link to the AI-generated transcript of the call                   | *(Not a dropdown)*                                               |
+| **Recording URL**       | `sf_recording_url`       | Single-line text | Link to the audio recording of the call                           | *(Not a dropdown)*                                               |
+| **Booking Link**        | `sf_booking_link`        | Single-line text | URL of the meeting booked via HubSpot/Calendly                    | *(Not a dropdown)*                                               |
+| **Meeting ID**          | `sf_meeting_id`          | Single-line text | Unique identifier for the booked meeting                          | *(Not a dropdown)*                                               |
+| **Agent Notes**         | `sf_agent_notes`         | Multi-line text  | Notes captured by the agent (formatted text or JSON)              | *(Not a dropdown)*                                               |
+| **Attempt Count**       | `sf_attempt_count`       | Number           | Total number of call attempts made                                | *(Not a dropdown)*                                               |
+| **Last Webhook Status** | `sf_last_webhook_status` | Single-line text | Stores the response status from the last webhook (e.g., 200, 403) | *(Not a dropdown)*                                               |
+| **Agent Version**       | `sf_agent_version`       | Single-line text | Used to track which version of the voice agent was used           | *(Optional: you can make this a dropdown if using fixed values)* |

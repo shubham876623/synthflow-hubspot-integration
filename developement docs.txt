@@ -1,0 +1,2 @@
+{{trigger['body']['properties']['hs_timezone']['value']}}
+{{trigger['body']['associated-company']['properties']['timezone']['value']}}

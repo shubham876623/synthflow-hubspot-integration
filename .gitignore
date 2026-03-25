@@ -1,0 +1,19 @@
+# Environment
+.env
+env/
+venv/
+__pycache__/
+
+# Secrets
+*.pem
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Test/scratch files
+input.txt
